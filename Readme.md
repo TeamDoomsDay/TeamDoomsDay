@@ -1,152 +1,66 @@
+<div align="center">
+
+<img src="https://teamdoomsday.github.io/assets/brand/logo.webp" alt="D00msDay logo" width="480">
+
 # D00msDay
 
-> **We Are the Zero-Day. Think Beyond The Firewall.**
+**We Are the Zero-Day. Think Beyond The Firewall.**
 
-D00msDay is a cybersecurity team founded on **10 April 2026** by students pursuing **BSc (Hons) Cyber Security and Ethical Hacking** at Coventry University.
+[Website](https://teamdoomsday.github.io/) · [Results](#results) · [Team](#team) · [Email](mailto:teams.DoomsDay@proton.me)
 
-Our mission is simple:
+</div>
 
-* Learn through practice
-* Compete through teamwork
-* Research through curiosity
-* Build through innovation
+## About
 
----
+D00msDay is a student cybersecurity CTF and hackathon team. We were founded on 10 April 2026 by students on the BSc (Hons) Cyber Security and Ethical Hacking course at Coventry University.
 
-## About Us
+We learn by practising, compete as a team, and publish what we learn. Our focus areas include CTF competitions, digital forensics, OSINT, reverse engineering, web security, cryptography, and open source tool development.
 
-D00msDay is a collaborative team focused on:
+## Team
 
-* Capture The Flag (CTF) Competitions
-* Digital Forensics
-* Open Source Intelligence (OSINT)
-* Reverse Engineering
-* Web Security
-* Cryptography
-* Security Research
-* AI-Assisted Security Projects
-* Open Source Tool Development
+Real identities are not published. Members are known by these handles.
 
-We believe practical experience is one of the most effective ways to develop cybersecurity skills and contribute to the security community.
+| Handle | Focus |
+| --- | --- |
+| Dr.DooM | Web exploitation, OSINT, reconnaissance |
+| SDGuru | Digital forensics, incident and threat analysis |
+| shyCLONE | Reverse engineering, cryptography, tool development |
+| Roshan_07 | Team member |
+| Forsty | Team member |
+| BoDHI | Team member |
 
----
+## Results
 
-## Team Philosophy
+| Event | Format | Placement |
+| --- | --- | --- |
+| NetaNix CTF | 24 hours | 4th of 17 teams |
+| Hack Astra (international) | 31 hours | 82nd of 450 teams |
+| Digital Forensics CTF | Competition | Completed |
+| Lumbini Province Police Hackathon | Hackathon | Took part |
 
-```text
-Knowledge over Ego
-Research over Assumption
-Learning over Perfection
-Progress over Excuses
-```
+## What we work on
 
----
+- Capture the Flag competitions
+- Digital forensics and incident analysis
+- OSINT and reconnaissance
+- Reverse engineering and cryptography
+- Web security
+- Open source security tools
 
-## Core Statistics
+Writeups are summarised on the website: [teamdoomsday.github.io/#writeups](https://teamdoomsday.github.io/#writeups).
 
-| Metric              | Value         |
-| ------------------- | ------------- |
-| Formation Date      | 10 April 2026 |
-| Active Core Members | 3             |
-| CTFs Participated   | 4             |
-| Flags Captured      | 50+           |
-| Highest Placement   | 3rd Place     |
-| Status              | Active        |
+## Current objectives
 
----
-
-## Competitions
-
-### Digital Forensics CTF
-
-Focused on evidence analysis, investigation techniques, and forensic methodologies.
-
-### NetaNix CTF
-
-* Duration: 24 Hours
-* Placement: 4th / 17 Teams
-
-### Hack Astra
-
-* Duration: 31 Hours
-* International Competition
-* Placement: 82 / 450 Teams
-
-### Lumbini Province Police Hackathon
-
-Cybersecurity and innovation-focused hackathon participation.
-
----
-
-## Areas of Interest
-
-* Offensive Security
-* Digital Forensics
-* Threat Intelligence
-* OSINT
-* Secure Software Development
-* Artificial Intelligence
-* Open Source Projects
-* Security Education
-
----
-
-## Current Objectives
-
-* Participate in international CTF events
-* Publish technical writeups
-* Develop open-source cybersecurity tools
-* Explore AI-assisted security research
-* Support cybersecurity awareness initiatives
-* Expand technical expertise through collaboration
-
----
-
-## Team Structure
-
-To maintain operational privacy, member identities are not publicly disclosed.
-
-| Alias   | Focus Areas                                           |
-| ------- | ----------------------------------------------------- |
-| Phantom | Web Exploitation · OSINT · Recon                      |
-| Specter | Digital Forensics · Incident Analysis                 |
-| Cipher  | Reverse Engineering · Cryptography · Tool Development |
-
----
-
-## Writeups
-
-Selected writeups and research notes will be published as they become available.
-
-Topics include:
-
-* Digital Forensics
-* Web Exploitation
-* OSINT
-* Reverse Engineering
-* CTF Walkthroughs
-* Security Research
-
----
+- Compete in more CTF and hackathon events
+- Publish technical writeups
+- Build open source security tools
+- Strengthen skills through teamwork and regular practice
 
 ## Connect
 
-📧 [team.doomsday@gmail.com](mailto:team.doomsday@gmail.com)
+- Website: [teamdoomsday.github.io](https://teamdoomsday.github.io/)
+- Older versions of the site: [v1](https://teamdoomsday.github.io/v1/), [v2](https://teamdoomsday.github.io/v2/), [v3](https://teamdoomsday.github.io/v3/)
+- Email: [teams.DoomsDay@proton.me](mailto:teams.DoomsDay@proton.me)
+- Discord: D00msDay
 
-📧 [teams.DoomsDay@proton.me](mailto:teams.DoomsDay@proton.me)
-
-🌐 https://teamdoomsday.github.io/
-
-💬 Discord: D00msDay
-
----
-
-## Motto
-
-> "We Are the Zero-Day. Think Beyond The Firewall."
-
----
-
-### D00msDay © 2026
-
-Built for learning, research, innovation, and cybersecurity excellence.
+<sub>D00msDay © 2026. Built for learning, research and cybersecurity practice.</sub>
